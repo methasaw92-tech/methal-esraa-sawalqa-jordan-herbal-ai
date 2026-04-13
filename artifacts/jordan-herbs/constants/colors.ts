@@ -1,13 +1,13 @@
 const colors = {
   light: {
-    text: "#0a0a0a",
+    text: "#000000",
     tint: "#2B4434",
 
     background: "#F8F6F0",
-    foreground: "#1a1a1a",
+    foreground: "#000000",
 
     card: "#FFFFFF",
-    cardForeground: "#1a1a1a",
+    cardForeground: "#000000",
 
     primary: "#2B4434",
     primaryForeground: "#FFFFFF",
@@ -16,7 +16,7 @@ const colors = {
     secondaryForeground: "#1a1a1a",
 
     muted: "#F0EDE6",
-    mutedForeground: "#6B7280",
+    mutedForeground: "#1a1a1a",
 
     accent: "#DABD8C",
     accentForeground: "#1a1a1a",

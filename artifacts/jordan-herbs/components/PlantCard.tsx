@@ -117,7 +117,7 @@ export function PlantCard({ plant, onPress, onSave, isSaved, compact }: PlantCar
             {plant.scientificName}
           </Text>
           <Text
-            style={[styles.description, { color: colors.mutedForeground, fontFamily: "Inter_400Regular" }]}
+            style={[styles.description, { color: colors.foreground, fontFamily: "Inter_600SemiBold" }]}
             numberOfLines={2}
           >
             {plant.description[t("ar", "en") as "ar" | "en"]}
@@ -125,7 +125,7 @@ export function PlantCard({ plant, onPress, onSave, isSaved, compact }: PlantCar
           <View style={styles.usesList}>
             {plant.uses[t("ar", "en") as "ar" | "en"].slice(0, 2).map((use, i) => (
               <View key={i} style={[styles.useTag, { backgroundColor: colors.muted }]}>
-                <Text style={[styles.useTagText, { color: colors.primary, fontFamily: "Inter_500Medium" }]}>
+                <Text style={[styles.useTagText, { color: colors.primary, fontFamily: "Inter_700Bold" }]}>
                   {use}
                 </Text>
               </View>
