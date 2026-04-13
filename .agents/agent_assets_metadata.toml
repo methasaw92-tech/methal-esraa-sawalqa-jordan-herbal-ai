@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "lNulADPZX5MYuB8FtzOoe"
+uri = "file://artifacts/jordan-herbs/assets/images/icon.png"
+type = "image"
+title = "jordan herbs app icon"
+
+[[generated]]
+id = "plUfdRNrV4jQmDvwVsE8x"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_artemisia.png"
+type = "image"
+title = "artemisia herb photo"
+
+[[generated]]
+id = "9mIXv6f1uForJvMebLk1m"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_thyme.png"
+type = "image"
+title = "thyme herb photo"
+
+[[generated]]
+id = "HLQWXPHcvlSBmZ69Qz2Ml"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_chamomile.png"
+type = "image"
+title = "chamomile herb photo"
+
+[[generated]]
+id = "gwP4ddt6nQqAl4GljpjyS"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_sage.png"
+type = "image"
+title = "sage herb photo"
+
+[[generated]]
+id = "5lQSIdMAku2U3VdbJDr2B"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_rosemary.png"
+type = "image"
+title = "rosemary herb photo"
+
+[[generated]]
+id = "qO5gh23I0XgsolMz1-FWu"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_mint.png"
+type = "image"
+title = "mint herb photo"
+
+[[generated]]
+id = "JkXoGXACO8ii5aPRJViDm"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_nigella.png"
+type = "image"
+title = "nigella sativa photo"
+
+[[generated]]
+id = "eQgrLM2oXaExbIy9zmMuK"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_aloe.png"
+type = "image"
+title = "aloe vera photo"
+
+[[generated]]
+id = "vDYbEDUY-Q7Ul5faewDqq"
+uri = "file://artifacts/jordan-herbs/assets/images/herb_lavender.png"
+type = "image"
+title = "lavender herb photo"

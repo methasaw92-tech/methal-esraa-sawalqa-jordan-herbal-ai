@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "دليل النباتات الطبية الأردنية"
+version = "1.0.0"
+id = "artifacts/jordan-herbs"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 22928
+
+[services.development]
+run = "pnpm --filter @workspace/jordan-herbs run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/jordan-herbs", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/jordan-herbs", "run", "serve" ]
+
+[services.env]
+PORT = "22928"
+BASE_PATH = "/"
