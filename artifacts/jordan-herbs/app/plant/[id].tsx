@@ -137,12 +137,64 @@ export default function PlantDetailScreen() {
       >
         {activeTab === "overview" && (
           <View>
+            {/* Special status badges */}
+            {(plant.isProtected || plant.isToxic) && (
+              <View style={styles.badgesRow}>
+                {plant.isProtected && (
+                  <View style={[styles.statusBadge, { backgroundColor: "#10B981" }]}>
+                    <Feather name="shield" size={12} color="#FFF" />
+                    <Text style={[styles.statusBadgeText, { fontFamily: "Inter_600SemiBold" }]}>
+                      {t("نبتة محمية وطنياً", "Nationally Protected")}
+                    </Text>
+                  </View>
+                )}
+                {plant.isToxic && (
+                  <View style={[styles.statusBadge, { backgroundColor: "#EF4444" }]}>
+                    <Feather name="alert-octagon" size={12} color="#FFF" />
+                    <Text style={[styles.statusBadgeText, { fontFamily: "Inter_600SemiBold" }]}>
+                      {t("نبتة سامة", "Toxic Plant")}
+                    </Text>
+                  </View>
+                )}
+              </View>
+            )}
+
             {/* Description */}
-            <SectionCard title={t("الوصف", "Description")} colors={colors}>
+            <SectionCard title={t("نظرة عامة", "Overview")} colors={colors}>
               <Text style={[styles.bodyText, { color: colors.foreground, fontFamily: "Inter_400Regular", textAlign: "right" }]}>
                 {plant.description[lang]}
               </Text>
             </SectionCard>
+
+            {/* Other names + Family */}
+            {(plant.otherNames || plant.family) && (
+              <SectionCard title={t("التصنيف والأسماء", "Classification & Names")} colors={colors}>
+                {plant.family && (
+                  <View style={[styles.infoRow, { marginBottom: 8 }]}>
+                    <Feather name="layers" size={14} color={colors.primary} />
+                    <Text style={[styles.infoText, { color: colors.foreground, fontFamily: "Inter_500Medium" }]}>
+                      {t("الفصيلة", "Family")}: {plant.family[lang]}
+                    </Text>
+                  </View>
+                )}
+                {plant.otherNames && plant.otherNames[lang].length > 0 && (
+                  <View>
+                    <Text style={[styles.bodyText, { color: colors.mutedForeground, fontFamily: "Inter_500Medium", textAlign: "right", marginBottom: 6 }]}>
+                      {t("أسماء أخرى:", "Other names:")}
+                    </Text>
+                    <View style={styles.compoundsList}>
+                      {plant.otherNames[lang].map((name, i) => (
+                        <View key={i} style={[styles.compoundBadge, { backgroundColor: colors.muted }]}>
+                          <Text style={[styles.compoundText, { color: colors.primary, fontFamily: "Inter_500Medium" }]}>
+                            {name}
+                          </Text>
+                        </View>
+                      ))}
+                    </View>
+                  </View>
+                )}
+              </SectionCard>
+            )}
 
             {/* Uses */}
             <SectionCard title={t("الاستخدامات الطبية", "Medical Uses")} colors={colors}>
@@ -155,6 +207,36 @@ export default function PlantDetailScreen() {
                 </View>
               ))}
             </SectionCard>
+
+            {/* Physical characteristics */}
+            {plant.physicalCharacteristics && (
+              <SectionCard title={t("الخصائص الفيزيائية", "Physical Characteristics")} colors={colors}>
+                <View style={[styles.physRow, { borderBottomColor: colors.border }]}>
+                  <Text style={[styles.physValue, { color: colors.foreground, fontFamily: "Inter_400Regular" }]}>
+                    {plant.physicalCharacteristics.shape[lang]}
+                  </Text>
+                  <Text style={[styles.physLabel, { color: colors.primary, fontFamily: "Inter_600SemiBold" }]}>
+                    {t("الشكل", "Shape")}
+                  </Text>
+                </View>
+                <View style={[styles.physRow, { borderBottomColor: colors.border }]}>
+                  <Text style={[styles.physValue, { color: colors.foreground, fontFamily: "Inter_400Regular" }]}>
+                    {plant.physicalCharacteristics.smell[lang]}
+                  </Text>
+                  <Text style={[styles.physLabel, { color: colors.primary, fontFamily: "Inter_600SemiBold" }]}>
+                    {t("الرائحة", "Smell")}
+                  </Text>
+                </View>
+                <View style={[styles.physRow, { borderBottomWidth: 0 }]}>
+                  <Text style={[styles.physValue, { color: colors.foreground, fontFamily: "Inter_400Regular" }]}>
+                    {plant.physicalCharacteristics.taste[lang]}
+                  </Text>
+                  <Text style={[styles.physLabel, { color: colors.primary, fontFamily: "Inter_600SemiBold" }]}>
+                    {t("الطعم", "Taste")}
+                  </Text>
+                </View>
+              </SectionCard>
+            )}
 
             {/* Region & Season */}
             <SectionCard title={t("الموقع وموسم الجني", "Region & Harvest Season")} colors={colors}>
@@ -330,6 +412,34 @@ export default function PlantDetailScreen() {
               </Text>
             </SectionCard>
 
+            {plant.internalUse && (
+              <SectionCard title={t("الاستخدام الداخلي", "Internal Use")} colors={colors}>
+                <View style={[styles.useIconRow, { backgroundColor: colors.muted }]}>
+                  <Feather name="coffee" size={16} color={colors.primary} />
+                  <Text style={[styles.useIconLabel, { color: colors.primary, fontFamily: "Inter_600SemiBold" }]}>
+                    {t("للشرب أو الأكل", "For drinking or eating")}
+                  </Text>
+                </View>
+                <Text style={[styles.bodyText, { color: colors.foreground, fontFamily: "Inter_400Regular", textAlign: "right", marginTop: 8 }]}>
+                  {plant.internalUse[lang]}
+                </Text>
+              </SectionCard>
+            )}
+
+            {plant.externalUse && (
+              <SectionCard title={t("الاستخدام الخارجي", "External Use")} colors={colors}>
+                <View style={[styles.useIconRow, { backgroundColor: colors.muted }]}>
+                  <Feather name="droplet" size={16} color={colors.primary} />
+                  <Text style={[styles.useIconLabel, { color: colors.primary, fontFamily: "Inter_600SemiBold" }]}>
+                    {t("للجلد أو الشعر أو التدليك", "For skin, hair, or massage")}
+                  </Text>
+                </View>
+                <Text style={[styles.bodyText, { color: colors.foreground, fontFamily: "Inter_400Regular", textAlign: "right", marginTop: 8 }]}>
+                  {plant.externalUse[lang]}
+                </Text>
+              </SectionCard>
+            )}
+
             <View style={[styles.disclaimerBox, { backgroundColor: colors.muted, borderColor: colors.border }]}>
               <Feather name="info" size={16} color={colors.mutedForeground} />
               <Text style={[styles.disclaimerText, { color: colors.mutedForeground, fontFamily: "Inter_400Regular", textAlign: "right" }]}>
@@ -493,4 +603,54 @@ const styles = StyleSheet.create({
     borderWidth: 1,
   },
   disclaimerText: { fontSize: 13, lineHeight: 20, flex: 1 },
+  badgesRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: 8,
+    justifyContent: "flex-end",
+    marginBottom: 12,
+  },
+  statusBadge: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 20,
+  },
+  statusBadgeText: {
+    color: "#FFF",
+    fontSize: 12,
+  },
+  physRow: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "flex-start",
+    paddingVertical: 10,
+    borderBottomWidth: 1,
+    gap: 12,
+  },
+  physLabel: {
+    fontSize: 13,
+    minWidth: 70,
+    textAlign: "left",
+  },
+  physValue: {
+    fontSize: 14,
+    flex: 1,
+    textAlign: "right",
+    lineHeight: 20,
+  },
+  useIconRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 8,
+    justifyContent: "flex-end",
+  },
+  useIconLabel: {
+    fontSize: 13,
+  },
 });
