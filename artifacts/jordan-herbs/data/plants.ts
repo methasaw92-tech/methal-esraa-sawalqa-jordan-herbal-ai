@@ -102,6 +102,7 @@ const IMG = {
   comfrey: require("../assets/images/herb_comfrey.jpg"),
   mustard: require("../assets/images/herb_mustard.jpg"),
   centaurium: require("../assets/images/herb_centaurium.jpg"),
+  fenugreek: require("../assets/images/herb_fenugreek.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1896,7 +1897,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["فريقة", "حلبة رومية"], en: ["Fenugreek", "Greek hay"] },
     family: { ar: "الفصيلة البقولية (Fabaceae)", en: "Fabaceae" },
     category: "hormonal",
-    image: IMG.nigella,
+    image: IMG.fenugreek,
     description: {
       ar: "نبات حولي تُزرع في الأردن منذ القدم. الجزء الأكثر استخداماً البذور الذهبية، بينما الأوراق الخضراء (الحلبة الخضراء) تُؤكل كخضار ورقية.",
       en: "Annual cultivated in Jordan since ancient times. Most used part is golden seeds, while green leaves are eaten as leafy vegetables."
