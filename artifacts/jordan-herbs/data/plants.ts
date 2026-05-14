@@ -85,6 +85,7 @@ const IMG = {
   borage: require("../assets/images/herb_borage.jpg"),
   juniper: require("../assets/images/herb_juniper.jpg"),
   sarcopoterium: require("../assets/images/herb_sarcopoterium.jpg"),
+  paronychia: require("../assets/images/herb_paronychia_real.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1114,7 +1115,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["حشيشة الفضة", "رجل الدجاجة", "المذهبة", "الفضية"], en: ["Silver whitlow-wort", "Algerian tea"] },
     family: { ar: "الفصيلة القرنفلية (Caryophyllaceae)", en: "Caryophyllaceae" },
     category: "kidney",
-    image: IMG.lavender,
+    image: IMG.paronychia,
     description: {
       ar: "نبات عشبي زاحف بأوراق صغيرة مغطاة بحراشف فضية لامعة تشبه الدراهم. مصنفة شعبياً 'صديقة الكلى' لقدرتها الفائقة على غسل الكلى وطرد الترسبات.",
       en: "Creeping herb with small leaves covered in shiny silver scales like coins. Folk-renowned 'friend of the kidney' for exceptional kidney-washing and deposit-flushing power."
