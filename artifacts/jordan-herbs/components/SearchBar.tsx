@@ -22,12 +22,12 @@ export function SearchBar({ value, onChangeText, placeholder, onFocus, onClear, 
         value={value}
         onChangeText={onChangeText}
         placeholder={placeholder}
-        placeholderTextColor={colors.mutedForeground}
+        placeholderTextColor="#666666"
         onFocus={onFocus}
         style={[
           styles.input,
           {
-            color: colors.foreground,
+            color: "#000000",
             fontFamily: "Inter_400Regular",
             textAlign: "right",
           },
