@@ -101,6 +101,7 @@ const IMG = {
   hyssop: require("../assets/images/herb_hyssop.jpg"),
   comfrey: require("../assets/images/herb_comfrey.jpg"),
   mustard: require("../assets/images/herb_mustard.jpg"),
+  centaurium: require("../assets/images/herb_centaurium.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1855,7 +1856,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["قنطريون وردي", "حشيشة الحمى", "عشبة الحية", "المرارة"], en: ["Common centaury", "Pink centaury"] },
     family: { ar: "الفصيلة الجنطيانية (Gentianaceae)", en: "Gentianaceae" },
     category: "digestive",
-    image: IMG.chamomile,
+    image: IMG.centaurium,
     description: {
       ar: "نبات حولي بزهور وردية جميلة لكن طعمه مرّ للغاية. ينمو في المروج والمراعي الجبلية. عُرف قديماً بـ'حشيشة الحمى' لقدرته على خفض الحرارة.",
       en: "Annual with beautiful pink flowers but extremely bitter taste. Grows in mountain meadows and pastures. Anciently called 'fever herb' for fever reduction."
