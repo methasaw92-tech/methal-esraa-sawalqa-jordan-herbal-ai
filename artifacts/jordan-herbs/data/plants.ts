@@ -84,6 +84,7 @@ const IMG = {
   colocynth: require("../assets/images/herb_colocynth.jpg"),
   borage: require("../assets/images/herb_borage.jpg"),
   juniper: require("../assets/images/herb_juniper.jpg"),
+  sarcopoterium: require("../assets/images/herb_sarcopoterium.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1073,7 +1074,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["نتش", "قندول", "بلان الجبل"], en: ["Thorny burnet", "Spiny burnet"] },
     family: { ar: "الفصيلة الوردية (Rosaceae)", en: "Rosaceae" },
     category: "general",
-    image: IMG.artemisia,
+    image: IMG.sarcopoterium,
     description: {
       ar: "نبات شجيري شوكي معمر ينمو على شكل كرات شوكية متداخلة. يحمي التربة من الانجراف ويوفر مأوى للطيور. أحد أهم النباتات الشعبية لعلاج السكري في الأردن.",
       en: "Thorny perennial shrub growing as interlocking spiny balls. Protects soil from erosion and shelters birds. One of Jordan's most important folk diabetes remedies."
