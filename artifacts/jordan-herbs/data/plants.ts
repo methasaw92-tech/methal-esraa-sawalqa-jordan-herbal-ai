@@ -69,6 +69,7 @@ const IMG = {
   yarrow: require("../assets/images/herb_yarrow.jpg"),
   germander: require("../assets/images/herb_germander.jpg"),
   fennel: require("../assets/images/herb_fennel.jpg"),
+  anise: require("../assets/images/herb_anise.png"),
 };
 
 export const PLANTS: Plant[] = [
@@ -370,7 +371,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الأنيسون", "الحبة الحلوة", "الكمون الحلو"], en: ["Anise", "Aniseed"] },
     family: { ar: "الفصيلة الخيمية (Apiaceae)", en: "Apiaceae" },
     category: "respiratory",
-    image: IMG.mint,
+    image: IMG.anise,
     description: {
       ar: "نبات عشبي حولي بسيقان رقيقة وأزهار بيضاء صغيرة تتحول لبذور بيضاوية. ركيزة أساسية في العطارة الأردنية والحلويات التقليدية مثل قراص العيد.",
       en: "Annual herb with delicate stems and small white flowers that develop into oval seeds. A staple in Jordanian herbal medicine and traditional sweets like 'qaras al-eid'."
