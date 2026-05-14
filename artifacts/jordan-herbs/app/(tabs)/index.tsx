@@ -5,18 +5,19 @@ import {
   StyleSheet,
   ScrollView,
   TouchableOpacity,
-  FlatList,
   Platform,
+  ImageBackground,
 } from "react-native";
 import { useRouter } from "expo-router";
 import { Feather } from "@expo/vector-icons";
-import { LinearGradient } from "expo-linear-gradient";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useColors } from "@/hooks/useColors";
 import { useApp } from "@/context/AppContext";
 import { PlantCard } from "@/components/PlantCard";
 import { SearchBar } from "@/components/SearchBar";
 import { PLANTS, CATEGORIES, searchPlants } from "@/data/plants";
+
+const HERO_IMAGE = require("@/assets/images/hero.png");
 
 export default function HomeScreen() {
   const colors = useColors();
@@ -41,14 +42,16 @@ export default function HomeScreen() {
 
   return (
     <View style={[styles.container, { backgroundColor: colors.background }]}>
-      <LinearGradient
-        colors={[colors.primary, colors.herbDark]}
-        style={[styles.header, { paddingTop: topInset + 16 }]}
+      <ImageBackground
+        source={HERO_IMAGE}
+        style={[styles.hero, { paddingTop: topInset + 12 }]}
+        resizeMode="cover"
       >
+        <View style={styles.heroOverlay} />
         <View style={styles.headerTop}>
           <TouchableOpacity
             onPress={() => router.push("/ai-chat" as any)}
-            style={[styles.headerAction, { backgroundColor: "rgba(255,255,255,0.15)" }]}
+            style={[styles.headerAction, { backgroundColor: "rgba(0,0,0,0.35)" }]}
           >
             <Feather name="cpu" size={20} color="#FFF" />
           </TouchableOpacity>
@@ -62,7 +65,7 @@ export default function HomeScreen() {
           </View>
           <TouchableOpacity
             onPress={() => router.push("/profile" as any)}
-            style={[styles.headerAction, { backgroundColor: "rgba(255,255,255,0.15)" }]}
+            style={[styles.headerAction, { backgroundColor: "rgba(0,0,0,0.35)" }]}
           >
             <Feather name="user" size={20} color="#FFF" />
           </TouchableOpacity>
@@ -73,9 +76,10 @@ export default function HomeScreen() {
             onChangeText={setSearchQuery}
             placeholder={t("ابحث عن نبتة...", "Search for a plant...")}
             onClear={() => setSearchQuery("")}
+            containerStyle={{ backgroundColor: "rgba(255,255,255,0.92)" }}
           />
         </View>
-      </LinearGradient>
+      </ImageBackground>
 
       <ScrollView
         style={styles.scrollView}
@@ -220,9 +224,14 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
-  header: {
+  hero: {
     paddingHorizontal: 16,
     paddingBottom: 20,
+    overflow: "hidden",
+  },
+  heroOverlay: {
+    ...StyleSheet.absoluteFillObject,
+    backgroundColor: "rgba(0,0,0,0.35)",
   },
   headerTop: {
     flexDirection: "row",

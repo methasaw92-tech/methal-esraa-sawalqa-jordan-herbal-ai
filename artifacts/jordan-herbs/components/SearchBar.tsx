@@ -9,13 +9,14 @@ interface SearchBarProps {
   placeholder?: string;
   onFocus?: () => void;
   onClear?: () => void;
+  containerStyle?: any;
 }
 
-export function SearchBar({ value, onChangeText, placeholder, onFocus, onClear }: SearchBarProps) {
+export function SearchBar({ value, onChangeText, placeholder, onFocus, onClear, containerStyle }: SearchBarProps) {
   const colors = useColors();
 
   return (
-    <View style={[styles.container, { backgroundColor: colors.card, borderColor: colors.border }]}>
+    <View style={[styles.container, { backgroundColor: colors.card, borderColor: colors.border }, containerStyle]}>
       <Feather name="search" size={18} color={colors.mutedForeground} style={styles.icon} />
       <TextInput
         value={value}
