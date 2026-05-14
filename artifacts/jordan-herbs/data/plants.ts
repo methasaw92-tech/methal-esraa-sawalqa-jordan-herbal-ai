@@ -73,6 +73,7 @@ const IMG = {
   parietaria: require("../assets/images/herb_paronychia.jpg"),
   nettle: require("../assets/images/herb_nettle.jpg"),
   sisymbrium: require("../assets/images/herb_sisymbrium.jpg"),
+  biarum: require("../assets/images/herb_knotgrass.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -618,7 +619,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["لوف الحية", "جرو الحية", "أذن الحمار"], en: ["Snake lily", "Biarum"] },
     family: { ar: "الفصيلة اللوفية (Araceae)", en: "Araceae" },
     category: "joints",
-    image: IMG.artemisia,
+    image: IMG.biarum,
     description: {
       ar: "نبات درني معمر بأزهار غريبة الشكل أرجوانية داكنة قريبة من الأسود، رائحتها نفاذة تجذب الحشرات. تظهر في الخريف بعد المطر. سامة في حالتها الخام.",
       en: "Perennial tuberous plant with strange dark purple-near-black flowers and pungent smell attracting insects. Appears in autumn after rain. Toxic when raw."
