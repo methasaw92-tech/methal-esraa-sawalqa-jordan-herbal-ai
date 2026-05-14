@@ -92,6 +92,7 @@ const IMG = {
   cyclamen: require("../assets/images/herb_cyclamen.jpg"),
   alpinia: require("../assets/images/herb_alpinia.jpg"),
   equisetum: require("../assets/images/herb_equisetum.jpg"),
+  melissa: require("../assets/images/herb_melissa.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1399,7 +1400,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["ترنجان", "حشيشة النحل", "نعناع الليمون"], en: ["Lemon balm", "Bee balm"] },
     family: { ar: "الفصيلة الشفوية (Lamiaceae)", en: "Lamiaceae" },
     category: "nerve",
-    image: IMG.mint,
+    image: IMG.melissa,
     description: {
       ar: "نبات معمر من فصيلة النعناع برائحة ليمونية منعشة تجذب النحل بقوة (المليسا = نحلة العسل). يُزرع في حدائق المرتفعات الأردنية لخصائصه المهدئة.",
       en: "Mint-family perennial with refreshing lemony scent strongly attracting bees (Melissa = honeybee). Cultivated in Jordanian highland gardens for calming properties."
