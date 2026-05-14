@@ -78,6 +78,7 @@ const IMG = {
   blackiris: require("../assets/images/herb_blackiris.jpg"),
   harmal: require("../assets/images/herb_harmal.jpg"),
   sidr: require("../assets/images/herb_sidr.jpg"),
+  laurel: require("../assets/images/herb_laurel.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -820,7 +821,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["رند", "ورق اللورا", "باهشتة"], en: ["Bay leaves", "True laurel"] },
     family: { ar: "الفصيلة الغارية (Lauraceae)", en: "Lauraceae" },
     category: "respiratory",
-    image: IMG.thyme,
+    image: IMG.laurel,
     description: {
       ar: "شجرة معمرة دائمة الخضرة تنمو في المناطق الجبلية الشمالية الرطبة. تُستخدم أوراقها 'ورق اللورا' كتوابل، ويُستخلص من ثمارها زيت الغار الثمين لصناعة أجود أنواع الصابون.",
       en: "Evergreen perennial tree growing in moist northern mountain regions. Leaves 'lora' used as spice, fruits give precious laurel oil for finest soaps."
