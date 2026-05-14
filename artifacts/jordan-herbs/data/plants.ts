@@ -99,6 +99,7 @@ const IMG = {
   pricklypear: require("../assets/images/herb_pricklypear.jpg"),
   purslane: require("../assets/images/herb_purslane.jpg"),
   hyssop: require("../assets/images/herb_hyssop.jpg"),
+  comfrey: require("../assets/images/herb_comfrey.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1731,7 +1732,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["السنفيتون المخزني", "أذن الحمار", "جابر العظام"], en: ["Comfrey", "Knitbone"] },
     family: { ar: "الفصيلة الحمحمية (Boraginaceae)", en: "Boraginaceae" },
     category: "joints",
-    image: IMG.aloe,
+    image: IMG.comfrey,
     description: {
       ar: "نبات معمر بأوراق كبيرة خشنة وجذور قوية داكنة. سُمي 'جابر العظام' لأنه استُخدم آلاف السنين لتسريع التئام الكسور والتمزقات. يحتوي على الألانتوين السحري.",
       en: "Perennial with large rough leaves and strong dark roots. Called 'bone-setter' for millennia of use accelerating fracture and tear healing. Contains magical allantoin."
