@@ -88,6 +88,7 @@ const IMG = {
   paronychia: require("../assets/images/herb_paronychia_real.jpg"),
   milkthistle: require("../assets/images/herb_scolymus.jpg"),
   oleander: require("../assets/images/herb_oleander.jpg"),
+  vitex: require("../assets/images/herb_vitex.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1232,7 +1233,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["شجرة العفة", "فلفل الرهبان", "مديد", "أصابع العذراء"], en: ["Chaste tree", "Monk's pepper", "Vitex"] },
     family: { ar: "الفصيلة اللويزية (Verbenaceae)", en: "Verbenaceae" },
     category: "women",
-    image: IMG.chamomile,
+    image: IMG.vitex,
     description: {
       ar: "شجيرة معمرة تنمو في مجاري الوديان الجافة. بذورها وأوراقها تُستخدم على نطاق واسع في عطارة الأردن لتنظيم هرمونات المرأة وعلاج اضطرابات الدورة الشهرية.",
       en: "Perennial shrub growing in dry valley channels. Its seeds and leaves are widely used in Jordanian herbalism for regulating women's hormones and menstrual disorders."
