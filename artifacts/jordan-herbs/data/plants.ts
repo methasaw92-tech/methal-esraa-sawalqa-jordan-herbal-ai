@@ -93,6 +93,7 @@ const IMG = {
   alpinia: require("../assets/images/herb_alpinia.jpg"),
   equisetum: require("../assets/images/herb_equisetum.jpg"),
   melissa: require("../assets/images/herb_melissa.jpg"),
+  poppy: require("../assets/images/herb_poppy.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1482,7 +1483,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الدحنون", "الحنون", "شقيق", "زهر الدم"], en: ["Crown anemone", "Wind flower"] },
     family: { ar: "الفصيلة الحوذانية (Ranunculaceae)", en: "Ranunculaceae" },
     category: "nerve",
-    image: IMG.lavender,
+    image: IMG.poppy,
     description: {
       ar: "نبات حولي يظهر في الأردن مع دفء الربيع. زهرة حمراء قانية ببتلات رقيقة وأسدية سوداء. تختلف عن الخشخاش رغم التشابه (لا تحتوي على المخدرات).",
       en: "Annual plant appearing in Jordan with spring warmth. Bright red flower with delicate petals and black stamens. Different from poppy despite resemblance (no opiates)."
