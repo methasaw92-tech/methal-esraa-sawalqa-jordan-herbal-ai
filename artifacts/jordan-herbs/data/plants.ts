@@ -76,6 +76,7 @@ const IMG = {
   biarum: require("../assets/images/herb_knotgrass.jpg"),
   plantain: require("../assets/images/herb_plantain.jpg"),
   blackiris: require("../assets/images/herb_blackiris.jpg"),
+  harmal: require("../assets/images/herb_harmal.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -736,7 +737,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["غلقة الذئب", "سذاب بري"], en: ["Syrian rue", "Wild rue"] },
     family: { ar: "الفصيلة الغردقية (Nitrariaceae)", en: "Nitrariaceae" },
     category: "joints",
-    image: IMG.artemisia,
+    image: IMG.harmal,
     description: {
       ar: "نبات معمر يتحمل الجفاف والملوحة الشديدة، ينتشر في بادية الشام. ارتبط قديماً بالطب الروحاني والعلاجي. سام بجرعات عالية ويحتوي على قلويدات قوية تؤثر على الجهاز العصبي.",
       en: "Perennial highly drought- and salt-tolerant, spread across Levantine desert. Historically tied to spiritual and medicinal practices. Toxic in high doses, contains powerful alkaloids affecting the nervous system."
