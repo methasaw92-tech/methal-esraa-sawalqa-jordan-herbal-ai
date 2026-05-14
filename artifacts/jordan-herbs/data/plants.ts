@@ -66,6 +66,7 @@ const IMG = {
   nigella: require("../assets/images/herb_nigella.png"),
   aloe: require("../assets/images/herb_sage.png"),
   lavender: require("../assets/images/herb_lavender.png"),
+  yarrow: require("../assets/images/herb_yarrow.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -203,7 +204,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["حزنبل", "أخيلية", "شاي الجبل", "مسك القرية"], en: ["Yarrow", "Milfoil"] },
     family: { ar: "الفصيلة المركبة (Asteraceae)", en: "Asteraceae" },
     category: "digestive",
-    image: IMG.artemisia,
+    image: IMG.yarrow,
     description: {
       ar: "نبات عشبي معمر يصمد في البيئات الجافة والتربة الصخرية، له مكانة خاصة في الطب العربي القديم والحديث في الأردن. يحتوي على مادة الأزولين القوية المضادة للالتهابات.",
       en: "A perennial herb resilient in dry environments and rocky soils, with a special place in Jordanian traditional and modern medicine. Contains powerful anti-inflammatory azulene."
