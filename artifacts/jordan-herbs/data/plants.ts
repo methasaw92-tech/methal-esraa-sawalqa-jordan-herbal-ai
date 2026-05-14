@@ -70,6 +70,7 @@ const IMG = {
   germander: require("../assets/images/herb_germander.jpg"),
   fennel: require("../assets/images/herb_fennel.jpg"),
   anise: require("../assets/images/herb_anise.png"),
+  parietaria: require("../assets/images/herb_paronychia.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -412,7 +413,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["حشيشة الزجاج", "ودينة", "كسار الحجر", "مخلب الحمامة"], en: ["Pellitory-of-the-wall", "Spreading pellitory"] },
     family: { ar: "الفصيلة القراصية (Urticaceae)", en: "Urticaceae" },
     category: "kidney",
-    image: IMG.chamomile,
+    image: IMG.parietaria,
     description: {
       ar: "نبات عشبي ينمو في شقوق الجدران القديمة والأسوار الصخرية. سُمي 'رجل الحمامة' لشكل أوراقه وسيقانه المحمرة. يُعرف بقدرته الفائقة على إدرار البول وتفتيت الحصى.",
       en: "An herb growing in cracks of old walls and rocky barriers. Named 'pigeon's foot' for its leaf shape and reddish stems. Famous for diuretic action and stone-breaking ability."
