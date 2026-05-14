@@ -90,6 +90,7 @@ const IMG = {
   oleander: require("../assets/images/herb_oleander.jpg"),
   vitex: require("../assets/images/herb_vitex.jpg"),
   cyclamen: require("../assets/images/herb_cyclamen.jpg"),
+  alpinia: require("../assets/images/herb_alpinia.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1315,7 +1316,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الخولنجان الصغير", "القسط العربي"], en: ["Lesser galangal"] },
     family: { ar: "الفصيلة الزنجبيلية (Zingiberaceae)", en: "Zingiberaceae" },
     category: "digestive",
-    image: IMG.nigella,
+    image: IMG.alpinia,
     description: {
       ar: "نبات معمر من الفصيلة الزنجبيلية. أصله جنوب شرق آسيا لكنه دخل الطب الأردني عبر طرق التجارة منذ قرون. يُستخدم كتوابل وعلاج معاً.",
       en: "Perennial from ginger family. Originally from Southeast Asia but entered Jordanian medicine via trade routes centuries ago. Used as both spice and remedy."
