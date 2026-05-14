@@ -71,6 +71,7 @@ const IMG = {
   fennel: require("../assets/images/herb_fennel.jpg"),
   anise: require("../assets/images/herb_anise.png"),
   parietaria: require("../assets/images/herb_paronychia.jpg"),
+  nettle: require("../assets/images/herb_nettle.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -535,7 +536,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["القراص", "حريق", "أنجرة", "العشبة اللسّاعة"], en: ["Stinging nettle", "Common nettle"] },
     family: { ar: "الفصيلة القراصية (Urticaceae)", en: "Urticaceae" },
     category: "blood",
-    image: IMG.chamomile,
+    image: IMG.nettle,
     description: {
       ar: "نبتة لسّاعة بشعيرات تفرز الهيستامين عند اللمس. غذاء خارق غني بالحديد والفيتامينات. تختفي خاصية اللسع تماماً عند الغلي أو التجفيف.",
       en: "Stinging plant with hairs that release histamine on contact. A superfood rich in iron and vitamins. Stinging property disappears when boiled or dried."
