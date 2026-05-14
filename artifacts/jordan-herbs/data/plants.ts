@@ -74,6 +74,7 @@ const IMG = {
   nettle: require("../assets/images/herb_nettle.jpg"),
   sisymbrium: require("../assets/images/herb_sisymbrium.jpg"),
   biarum: require("../assets/images/herb_knotgrass.jpg"),
+  plantain: require("../assets/images/herb_plantain.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -660,7 +661,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["وذينة", "مصاصة", "ذنب الفأر", "بردية", "لسان الكبش"], en: ["Greater plantain", "Common plantain"] },
     family: { ar: "الفصيلة الحملية (Plantaginaceae)", en: "Plantaginaceae" },
     category: "skin",
-    image: IMG.aloe,
+    image: IMG.plantain,
     description: {
       ar: "نبات معمر يتحمل دهس الأقدام، يوجد على أطراف الممرات. صيدلية متكاملة بفضل الألانطوين الذي يحفز ترميم الأنسجة، يُعرف بقدرته الفائقة على علاج الجروح.",
       en: "Foot-traffic-tolerant perennial found along paths. A complete pharmacy thanks to allantoin that stimulates tissue regeneration; renowned for wound healing."
