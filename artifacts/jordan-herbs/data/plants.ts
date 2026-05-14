@@ -80,6 +80,7 @@ const IMG = {
   sidr: require("../assets/images/herb_sidr.jpg"),
   laurel: require("../assets/images/herb_laurel.jpg"),
   crataegus: require("../assets/images/herb_crataegus.jpg"),
+  hibiscus: require("../assets/images/herb_hibiscus.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -904,7 +905,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الغجر", "الكجرات", "الكركديب"], en: ["Roselle", "Sour tea"] },
     family: { ar: "الفصيلة الخبازية (Malvaceae)", en: "Malvaceae" },
     category: "cardiovascular",
-    image: IMG.lavender,
+    image: IMG.hibiscus,
     description: {
       ar: "شجيرة حولية تُجفف 'سبلاتها' الحمراء لتصنع المشروب الياقوتي الشهير. يُقدم بارداً في الصيف منعشاً وساخناً في الشتاء كعلاج لخفض الضغط.",
       en: "Annual shrub whose red 'calyces' are dried for the famous ruby drink. Served cold in summer as refreshment, hot in winter to lower blood pressure."
