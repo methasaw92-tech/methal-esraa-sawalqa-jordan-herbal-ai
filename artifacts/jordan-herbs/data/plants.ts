@@ -82,6 +82,7 @@ const IMG = {
   crataegus: require("../assets/images/herb_crataegus.jpg"),
   hibiscus: require("../assets/images/herb_hibiscus.jpg"),
   colocynth: require("../assets/images/herb_colocynth.jpg"),
+  borage: require("../assets/images/herb_borage.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -989,7 +990,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الحمحم", "أبو العرق", "لسان البقر"], en: ["Borage", "Starflower"] },
     family: { ar: "الفصيلة الحمحمية (Boraginaceae)", en: "Boraginaceae" },
     category: "skin",
-    image: IMG.lavender,
+    image: IMG.borage,
     description: {
       ar: "نبتة عشبية حولية بأوراق خشنة وأزهار نجمية زرقاء سماوية. تنمو في السهول والمناطق الجبلية المعتدلة بكثافة في إربد والبلقاء وعمان.",
       en: "Annual herb with rough leaves and sky-blue star-shaped flowers. Grows densely in plains and moderate mountain regions in Irbid, Balqa and Amman."
