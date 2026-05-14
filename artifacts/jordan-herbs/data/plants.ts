@@ -68,6 +68,7 @@ const IMG = {
   lavender: require("../assets/images/herb_lavender.png"),
   yarrow: require("../assets/images/herb_yarrow.jpg"),
   germander: require("../assets/images/herb_germander.jpg"),
+  fennel: require("../assets/images/herb_fennel.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -328,7 +329,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الشمّار", "السنوت", "الرازيانج", "الحبة الحلوة"], en: ["Fennel", "Sweet fennel"] },
     family: { ar: "الفصيلة الخيمية (Apiaceae)", en: "Apiaceae" },
     category: "digestive",
-    image: IMG.mint,
+    image: IMG.fennel,
     description: {
       ar: "نبات عشبي معمر بسيقان قائمة وأوراق خيطية دقيقة وأزهار صفراء على شكل خيمة. يُستخدم في الأردن كنوع من التوابل وفي المعجنات وكعلاج طبيعي للهضم.",
       en: "A perennial herb with erect stems, fine threadlike leaves, and yellow umbrella-shaped flowers. Used in Jordan as a spice, in pastries, and as a natural digestive remedy."
