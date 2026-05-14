@@ -86,6 +86,7 @@ const IMG = {
   juniper: require("../assets/images/herb_juniper.jpg"),
   sarcopoterium: require("../assets/images/herb_sarcopoterium.jpg"),
   paronychia: require("../assets/images/herb_paronychia_real.jpg"),
+  milkthistle: require("../assets/images/herb_scolymus.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1155,7 +1156,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["السلبين", "مريمي", "الخرشف البري", "الشوك الحليبي"], en: ["Milk thistle", "Mary thistle"] },
     family: { ar: "الفصيلة المركبة (Asteraceae)", en: "Asteraceae" },
     category: "liver",
-    image: IMG.thyme,
+    image: IMG.milkthistle,
     description: {
       ar: "نبات شوكي ضخم بأوراق خضراء عريضة موشحة بعروق بيضاء حليبية وأزهار بنفسجية. يحتوي على السيليمارين، أقوى مضاد طبيعي لحماية وترميم الكبد في العالم.",
       en: "Massive thorny plant with broad green leaves veined with milky white and purple flowers. Contains silymarin, the world's strongest natural liver protector and regenerator."
