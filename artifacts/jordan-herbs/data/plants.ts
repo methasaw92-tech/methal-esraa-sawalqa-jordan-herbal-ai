@@ -79,6 +79,7 @@ const IMG = {
   harmal: require("../assets/images/herb_harmal.jpg"),
   sidr: require("../assets/images/herb_sidr.jpg"),
   laurel: require("../assets/images/herb_laurel.jpg"),
+  crataegus: require("../assets/images/herb_crataegus.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -862,7 +863,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["نغش", "زعرور الأودية"], en: ["Hawthorn", "Mediterranean medlar"] },
     family: { ar: "الفصيلة الوردية (Rosaceae)", en: "Rosaceae" },
     category: "cardiovascular",
-    image: IMG.rosemary,
+    image: IMG.crataegus,
     description: {
       ar: "نبات شجري شائك معمر ينمو في المرتفعات الجبلية. يُعرف عالمياً وفي الطب العربي القديم كأحد أقوى المنظمات الطبيعية لعمل القلب والأوعية الدموية.",
       en: "Thorny perennial tree growing in mountain highlands. Recognized globally and in classical Arab medicine as one of the strongest natural cardiovascular regulators."
