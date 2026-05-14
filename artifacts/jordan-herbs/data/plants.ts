@@ -96,6 +96,7 @@ const IMG = {
   poppy: require("../assets/images/herb_poppy.jpg"),
   adiantum: require("../assets/images/herb_adiantum.jpg"),
   scolymus: require("../assets/images/herb_marrubium.jpg"),
+  pricklypear: require("../assets/images/herb_pricklypear.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1605,7 +1606,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["التين الشوكي", "الهندية", "كف الضبع"], en: ["Prickly pear", "Indian fig"] },
     family: { ar: "الفصيلة الصبّارية (Cactaceae)", en: "Cactaceae" },
     category: "digestive",
-    image: IMG.aloe,
+    image: IMG.pricklypear,
     description: {
       ar: "نبات عصاري بسيقان كالألواح المغطاة بالأشواك، وثماره البيضاوية اللذيذة. يُزرع في إربد والبلقاء وعجلون كحدود زراعية وأصبح مشروعاً اقتصادياً مهماً.",
       en: "Succulent with paddle-like spiny stems and delicious oval fruits. Cultivated in Irbid, Balqa and Ajloun as field borders and now an important economic crop."
