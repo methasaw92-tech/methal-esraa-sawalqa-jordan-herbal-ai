@@ -83,6 +83,7 @@ const IMG = {
   hibiscus: require("../assets/images/herb_hibiscus.jpg"),
   colocynth: require("../assets/images/herb_colocynth.jpg"),
   borage: require("../assets/images/herb_borage.jpg"),
+  juniper: require("../assets/images/herb_juniper.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1031,7 +1032,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["عَرعر", "نُبهل"], en: ["Phoenician juniper"] },
     family: { ar: "الفصيلة السروية (Cupressaceae)", en: "Cupressaceae" },
     category: "kidney",
-    image: IMG.rosemary,
+    image: IMG.juniper,
     description: {
       ar: "شجرة معمرة دائمة الخضرة من الصنوبريات، تنمو ببطء وتعيش لمئات السنين. تشكل غابات العرعر في جنوب الأردن (محمية ضانا والطفيلة) لوحة طبيعية فريدة.",
       en: "Slow-growing evergreen conifer that lives hundreds of years. Forms unique juniper forests in southern Jordan (Dana Reserve and Tafilah)."
