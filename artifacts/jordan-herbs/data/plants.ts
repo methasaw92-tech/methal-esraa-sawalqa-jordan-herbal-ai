@@ -77,6 +77,7 @@ const IMG = {
   plantain: require("../assets/images/herb_plantain.jpg"),
   blackiris: require("../assets/images/herb_blackiris.jpg"),
   harmal: require("../assets/images/herb_harmal.jpg"),
+  sidr: require("../assets/images/herb_sidr.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -779,7 +780,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["نبق", "عرج", "دوم", "سدر بري"], en: ["Christ's thorn", "Sidr tree"] },
     family: { ar: "الفصيلة النبقية (Rhamnaceae)", en: "Rhamnaceae" },
     category: "hair",
-    image: IMG.aloe,
+    image: IMG.sidr,
     description: {
       ar: "شجرة معمرة دائمة الخضرة تتحمل الحرارة العالية والجفاف. من أهم الأشجار للنحل لإنتاج 'عسل السدر' الأغلى ثمناً والأكثر فوائد في الأردن.",
       en: "Evergreen perennial tree tolerating high heat and drought. One of the most important trees for bees producing the priciest and most beneficial 'sidr honey' in Jordan."
