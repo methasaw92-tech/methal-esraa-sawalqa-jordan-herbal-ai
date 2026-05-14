@@ -75,6 +75,7 @@ const IMG = {
   sisymbrium: require("../assets/images/herb_sisymbrium.jpg"),
   biarum: require("../assets/images/herb_knotgrass.jpg"),
   plantain: require("../assets/images/herb_plantain.jpg"),
+  blackiris: require("../assets/images/herb_blackiris.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -702,7 +703,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["زهرة الأردن الوطنية"], en: ["Jordan's National Flower"] },
     family: { ar: "الفصيلة السوسنية (Iridaceae)", en: "Iridaceae" },
     category: "general",
-    image: IMG.lavender,
+    image: IMG.blackiris,
     description: {
       ar: "الزهرة الوطنية للأردن. لونها أرجواني داكن جداً يميل للسواد. تنمو في مناطق محددة في الأردن وتعتبر من النباتات المحمية قانونياً، يُمنع قطفها.",
       en: "Jordan's national flower. Very deep purple-near-black. Grows in specific Jordanian areas and is legally protected; collection forbidden."
