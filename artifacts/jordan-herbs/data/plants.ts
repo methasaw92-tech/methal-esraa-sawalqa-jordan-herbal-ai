@@ -100,6 +100,7 @@ const IMG = {
   purslane: require("../assets/images/herb_purslane.jpg"),
   hyssop: require("../assets/images/herb_hyssop.jpg"),
   comfrey: require("../assets/images/herb_comfrey.jpg"),
+  mustard: require("../assets/images/herb_mustard.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1772,7 +1773,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["الخريشة", "لفت بري", "قبأ"], en: ["Wild mustard", "Charlock"] },
     family: { ar: "الفصيلة الصليبية (Brassicaceae)", en: "Brassicaceae" },
     category: "joints",
-    image: IMG.thyme,
+    image: IMG.mustard,
     description: {
       ar: "نبات حولي سريع النمو ينتشر كبساط أصفر يغطي الحقول الأردنية في آذار. بذوره الصغيرة مخزن طبي هائل، تستخدم لبخات الخردل لتسكين آلام المفاصل.",
       en: "Fast-growing annual spreading as yellow carpet over Jordanian fields in March. Tiny seeds are a vast medicine cabinet; mustard plasters relieve joint pain."
