@@ -89,6 +89,7 @@ const IMG = {
   milkthistle: require("../assets/images/herb_scolymus.jpg"),
   oleander: require("../assets/images/herb_oleander.jpg"),
   vitex: require("../assets/images/herb_vitex.jpg"),
+  cyclamen: require("../assets/images/herb_cyclamen.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1274,7 +1275,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["قرضب", "بطباط", "حشيشة الأوجاع", "حشيشة العقد"], en: ["Knotgrass", "Knotweed"] },
     family: { ar: "الفصيلة البطباطية (Polygonaceae)", en: "Polygonaceae" },
     category: "kidney",
-    image: IMG.aloe,
+    image: IMG.cyclamen,
     description: {
       ar: "نبات زاحف بسيقان طويلة مفصلية تشبه العقد. تحمل دهس الأقدام بشكل مذهل، تنمو في الممرات والحقول وحتى شقوق الأرصفة. تُستخدم لوقف النزيف وتنظيف الكلى.",
       en: "Creeping plant with long jointed stems like knots. Remarkably foot-traffic-tolerant, grows in paths, fields and even pavement cracks. Used to stop bleeding and cleanse kidneys."
