@@ -98,6 +98,7 @@ const IMG = {
   scolymus: require("../assets/images/herb_marrubium.jpg"),
   pricklypear: require("../assets/images/herb_pricklypear.jpg"),
   purslane: require("../assets/images/herb_purslane.jpg"),
+  hyssop: require("../assets/images/herb_hyssop.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1689,7 +1690,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["أسنان داوود", "العشبة المقدسة"], en: ["Hyssop", "Holy herb"] },
     family: { ar: "الفصيلة الشفوية (Lamiaceae)", en: "Lamiaceae" },
     category: "respiratory",
-    image: IMG.lavender,
+    image: IMG.hyssop,
     description: {
       ar: "نبات معمر شجيري صغير ينمو بين الصخور الجبلية. ارتبط تاريخياً بالتطهير، وفي الأردن يُستخدم كعلاج أساسي في الطب العربي لمشاكل الصدر المزمنة.",
       en: "Small perennial shrub growing among mountain rocks. Historically tied to purification; in Jordan used as a primary Arab medicine for chronic chest problems."
