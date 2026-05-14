@@ -87,6 +87,7 @@ const IMG = {
   sarcopoterium: require("../assets/images/herb_sarcopoterium.jpg"),
   paronychia: require("../assets/images/herb_paronychia_real.jpg"),
   milkthistle: require("../assets/images/herb_scolymus.jpg"),
+  oleander: require("../assets/images/herb_oleander.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1197,7 +1198,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["ورد الحمار", "دفلى", "سمّ الحمار"], en: ["Oleander", "Rose laurel"] },
     family: { ar: "الفصيلة الدفلية (Apocynaceae)", en: "Apocynaceae" },
     category: "general",
-    image: IMG.lavender,
+    image: IMG.oleander,
     description: {
       ar: "⚠️ شجيرة دائمة الخضرة شديدة السمية. كل أجزائها قاتلة (الأوراق، الأزهار، الجذور، حتى الدخان). تنمو في الوديان وتُزرع كزينة في الشوارع. تحتوي على الأوليندرين الذي يؤثر على القلب.",
       en: "⚠️ Highly toxic evergreen shrub. All parts are deadly (leaves, flowers, roots, even smoke). Grows in valleys and is planted decoratively along streets. Contains oleandrin which affects the heart."
