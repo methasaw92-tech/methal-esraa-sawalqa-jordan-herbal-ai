@@ -67,6 +67,7 @@ const IMG = {
   aloe: require("../assets/images/herb_sage.png"),
   lavender: require("../assets/images/herb_lavender.png"),
   yarrow: require("../assets/images/herb_yarrow.jpg"),
+  germander: require("../assets/images/herb_germander.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -245,7 +246,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["مسك الجن", "الهلال", "أرطال", "حبق الراعي"], en: ["Felty germander", "Cat thyme"] },
     family: { ar: "الفصيلة الشفوية (Lamiaceae)", en: "Lamiaceae" },
     category: "digestive",
-    image: IMG.sage,
+    image: IMG.germander,
     description: {
       ar: "نبات عشبي معمر معطر يمتاز بقدرته العالية على البقاء في التربة الصخرية والجافة. من أكثر الأعشاب طلباً عند العطارين الأردنيين لعلاج المعدة والسكري.",
       en: "A perennial aromatic herb with high tolerance for rocky and dry soils. One of the most requested herbs by Jordanian herbalists for stomach and diabetes treatment."
