@@ -72,6 +72,7 @@ const IMG = {
   anise: require("../assets/images/herb_anise.png"),
   parietaria: require("../assets/images/herb_paronychia.jpg"),
   nettle: require("../assets/images/herb_nettle.jpg"),
+  sisymbrium: require("../assets/images/herb_sisymbrium.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -577,7 +578,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["عشب المغنين", "الفجيلة", "خردل السياج"], en: ["Hedge mustard", "Singer's plant"] },
     family: { ar: "الفصيلة الصليبية (Brassicaceae)", en: "Brassicaceae" },
     category: "respiratory",
-    image: IMG.mint,
+    image: IMG.sisymbrium,
     description: {
       ar: "نبات ينمو برياً في الأردن مع بداية الربيع، يشتهر بطعمه اللاذع الذي يشبه الخردل. تُعد 'سلطة الحويرنة باللبن' من أشهر الأطباق الموسمية الأردنية.",
       en: "Grows wild in Jordan in early spring, known for its mustard-like pungent taste. 'Hawerneh and yogurt salad' is a famous seasonal Jordanian dish."
