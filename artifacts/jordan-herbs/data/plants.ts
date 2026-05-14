@@ -94,6 +94,7 @@ const IMG = {
   equisetum: require("../assets/images/herb_equisetum.jpg"),
   melissa: require("../assets/images/herb_melissa.jpg"),
   poppy: require("../assets/images/herb_poppy.jpg"),
+  adiantum: require("../assets/images/herb_adiantum.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1523,7 +1524,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["شعر الأرض", "شعر الجياد", "الساق الأسود", "برشاوشان"], en: ["Maidenhair fern", "Venus hair"] },
     family: { ar: "الفصيلة الرهطية (Pteridaceae)", en: "Pteridaceae" },
     category: "hair",
-    image: IMG.thyme,
+    image: IMG.adiantum,
     description: {
       ar: "نبات سرخسي معمر لا يزهر، رقيق جداً، ينمو فقط في الأماكن الظليلة الرطبة. يرتبط في الأردن بجلسات الينابيع والوديان العميقة. اسمه الفارسي يعني 'دواء الصدر'.",
       en: "Non-flowering perennial fern, very delicate, grows only in moist shaded places. Linked in Jordan to spring and deep valley sites. Its Persian name means 'chest medicine'."
