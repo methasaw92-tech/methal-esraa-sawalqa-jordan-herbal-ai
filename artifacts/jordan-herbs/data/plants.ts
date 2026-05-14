@@ -95,6 +95,7 @@ const IMG = {
   melissa: require("../assets/images/herb_melissa.jpg"),
   poppy: require("../assets/images/herb_poppy.jpg"),
   adiantum: require("../assets/images/herb_adiantum.jpg"),
+  scolymus: require("../assets/images/herb_marrubium.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1564,7 +1565,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["شويكة", "سكوليمس", "مرار الجبل"], en: ["Golden thistle", "Spanish oyster thistle"] },
     family: { ar: "الفصيلة المركبة (Asteraceae)", en: "Asteraceae" },
     category: "liver",
-    image: IMG.artemisia,
+    image: IMG.scolymus,
     description: {
       ar: "نبات شوكي بمرارة شديدة وأزهار صفراء ذهبية. يعشقه النحل في الأردن وينتج منه عسل طبي من أجود الأنواع. يحتوي على الإنولين المفيد للسكري والأمعاء.",
       en: "Thorny plant with extreme bitterness and golden yellow flowers. Beloved by Jordanian bees, producing finest medicinal honey. Contains inulin beneficial for diabetes and gut."
