@@ -91,6 +91,7 @@ const IMG = {
   vitex: require("../assets/images/herb_vitex.jpg"),
   cyclamen: require("../assets/images/herb_cyclamen.jpg"),
   alpinia: require("../assets/images/herb_alpinia.jpg"),
+  equisetum: require("../assets/images/herb_equisetum.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1357,7 +1358,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["كنباث الحقول", "ذيل الفرس", "أذناب الخيل"], en: ["Horsetail", "Field horsetail"] },
     family: { ar: "الفصيلة الكنباثية (Equisetaceae)", en: "Equisetaceae" },
     category: "hair",
-    image: IMG.thyme,
+    image: IMG.equisetum,
     description: {
       ar: "نبات لا زهري معمر بسيقان مجوفة مفصلية تشبه ذيل الحصان. ينمو حول المياه. غني بالسيليكا، أقوى منشط طبيعي للشعر والأظافر والعظام.",
       en: "Non-flowering perennial with hollow jointed stems like a horse's tail. Grows around water. Rich in silica, the strongest natural booster for hair, nails and bones."
