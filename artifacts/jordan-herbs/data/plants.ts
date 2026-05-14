@@ -81,6 +81,7 @@ const IMG = {
   laurel: require("../assets/images/herb_laurel.jpg"),
   crataegus: require("../assets/images/herb_crataegus.jpg"),
   hibiscus: require("../assets/images/herb_hibiscus.jpg"),
+  colocynth: require("../assets/images/herb_colocynth.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -946,7 +947,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["العلقم", "مرار الصحراء", "تفاح الصحراء المر", "البطيخ البري"], en: ["Bitter apple", "Colocynth", "Desert gourd"] },
     family: { ar: "الفصيلة القرعية (Cucurbitaceae)", en: "Cucurbitaceae" },
     category: "joints",
-    image: IMG.artemisia,
+    image: IMG.colocynth,
     description: {
       ar: "نبات زاحف يشبه البطيخ، ينمو في التربة الرملية الجافة في البادية والأغوار. ثماره كرات صفراء شديدة المرارة، تُستخدم بحذر شديد لأنها مسهل قوي جداً.",
       en: "A creeping watermelon-like plant growing in dry sandy soils of badia and Ghor. Its yellow ball-fruits are extremely bitter, used with great caution as a powerful purgative."
