@@ -97,6 +97,7 @@ const IMG = {
   adiantum: require("../assets/images/herb_adiantum.jpg"),
   scolymus: require("../assets/images/herb_marrubium.jpg"),
   pricklypear: require("../assets/images/herb_pricklypear.jpg"),
+  purslane: require("../assets/images/herb_purslane.jpg"),
 };
 
 export const PLANTS: Plant[] = [
@@ -1647,7 +1648,7 @@ export const PLANTS: Plant[] = [
     otherNames: { ar: ["البقلة", "الرجلة", "بقلة حمقاء"], en: ["Purslane", "Pigweed"] },
     family: { ar: "الفصيلة الرجلية (Portulacaceae)", en: "Portulacaceae" },
     category: "cardiovascular",
-    image: IMG.mint,
+    image: IMG.purslane,
     description: {
       ar: "نبات حولي زاحف بسيقان حمراء لينة وأوراق لحمية خضراء. غني جداً بأوميغا 3 (الأعلى بين النباتات الورقية)، يستخدم في الفتوش الأردني وقلاية البقلة الريفية.",
       en: "Annual creeper with soft red stems and fleshy green leaves. Extremely rich in omega-3 (highest among leafy plants), used in Jordanian fattoush and rural 'qalayet baqla'."
