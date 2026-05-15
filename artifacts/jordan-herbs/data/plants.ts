@@ -70,7 +70,7 @@ const IMG = {
   germander: require("../assets/images/herb_germander.jpg"),
   fennel: require("../assets/images/herb_fennel.jpg"),
   anise: require("../assets/images/herb_anise.png"),
-  parietaria: require("../assets/images/herb_paronychia.jpg"),
+  parietaria: require("../assets/images/herb_parietaria.jpg"),
   nettle: require("../assets/images/herb_nettle.jpg"),
   sisymbrium: require("../assets/images/herb_sisymbrium.jpg"),
   biarum: require("../assets/images/herb_knotgrass.jpg"),
