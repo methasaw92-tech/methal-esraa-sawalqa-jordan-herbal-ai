@@ -59,7 +59,7 @@ export type PlantCategory =
 const IMG = {
   artemisia: require("../assets/images/herb_artemisia.jpg"),
   thyme: require("../assets/images/herb_thyme.png"),
-  chamomile: require("../assets/images/herb_chamomile.png"),
+  chamomile: require("../assets/images/herb_chamomile.jpg"),
   sage: require("../assets/images/herb_sage.png"),
   rosemary: require("../assets/images/herb_rosemary.png"),
   mint: require("../assets/images/herb_mint.png"),
