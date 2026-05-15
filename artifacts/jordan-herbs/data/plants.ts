@@ -64,7 +64,7 @@ const IMG = {
   rosemary: require("../assets/images/herb_rosemary.png"),
   mint: require("../assets/images/herb_mint.png"),
   nigella: require("../assets/images/herb_nigella.png"),
-  aloe: require("../assets/images/herb_sage.png"),
+  aloe: require("../assets/images/herb_aloe.jpg"),
   lavender: require("../assets/images/herb_lavender.jpg"),
   yarrow: require("../assets/images/herb_yarrow.jpg"),
   germander: require("../assets/images/herb_germander.jpg"),
