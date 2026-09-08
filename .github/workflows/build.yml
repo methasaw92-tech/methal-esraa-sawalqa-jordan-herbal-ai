@@ -10,23 +10,34 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-      - name: Set up Node.js
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 20
+
+      - name: Setup Java JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
 
       - name: Install dependencies
         run: npm install
 
+      - name: Install Expo CLI
+        run: npm install -g expo-cli eas-cli
+
+      - name: Prebuild Expo (Generate Android Folder)
+        run: npx expo prebuild --platform android
+
       - name: Build Android APK
         run: |
-          if [ -d "android" ]; then
-            cd android && ./gradlew assembleRelease
-          else
-            echo "Android directory not found!"
-          fi
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleRelease
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
